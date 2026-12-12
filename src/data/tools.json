@@ -52667,5 +52667,21 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "name": "Black Falcon AI Model",
+    "category": "Video",
+    "subcategory": "AI Video Generator",
+    "description": "Create cinematic videos with Happy Wan, formerly Black Falcon AI Model. Generate clips up to 45 seconds with 70 references, synced sound, and 1080p output.",
+    "url": "https://blackfalconaimodel.com/",
+    "tags": [
+      "AI video generator",
+      "Happy Wan",
+      "text to video",
+      "image to video"
+    ],
+    "pricing": "Freemium",
+    "logo_url": "https://blackfalconaimodel.com/black-falcon-ai-model-assets/apple-touch-icon.png?v=20261207",
+    "featured": false
   }
 ]
