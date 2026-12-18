@@ -52667,5 +52667,29 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1027",
+    "name": "Evergen AI",
+    "slug": "evergen-ai",
+    "category": "Video",
+    "subcategory": "Video Generation",
+    "description": "Evergen AI is an all-in-one creative studio for short videos from text or images, plus image, music, voice and audio generation in one workspace.",
+    "url": "https://evergenai.app/",
+    "tags": [
+      "text-to-video",
+      "image-to-video",
+      "video generation",
+      "ai creative studio",
+      "ai agent"
+    ],
+    "pricing": "Freemium",
+    "logo_url": "https://evergenai.app/favicon.svg",
+    "status": "active",
+    "last_verified": "2026-12-17",
+    "access_methods": [
+      "Web App"
+    ]
   }
+
 ]
